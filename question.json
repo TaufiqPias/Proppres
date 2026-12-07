@@ -1,0 +1,2042 @@
+{
+ "testTitle": "Property Preservation Processor Training",
+ "questions": [
+  {
+   "question": "What does \"property preservation\" mean?",
+   "options": [
+    "Selling a property at auction",
+    "Demolishing an old property and rebuilding it",
+    "Renting a property out to tenants",
+    "Keeping a property in its current condition and protecting it"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "Which of these is part of our job when a property comes to us?",
+   "options": [
+    "Negotiating the sale price with buyers",
+    "Choosing a new owner for the property",
+    "Collecting rent from the previous owner",
+    "Protecting it from deterioration and from violations"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "Most American properties handled in preservation are under a:",
+   "options": [
+    "Government grant",
+    "Insurance policy",
+    "Rental contract",
+    "Bank loan"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "Which of these is a reason properties get abandoned?",
+   "options": [
+    "Very low property tax",
+    "Late payment of the loan",
+    "A newly installed roof",
+    "Early repayment of the loan"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "Why did banks start the Preservation Program?",
+   "options": [
+    "To avoid paying taxes",
+    "To sell the property at a higher price immediately",
+    "To give the property to the neighbors",
+    "They do not want an abandoned property to go down because of weather or other damage"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "In the Preservation Cycle, what is the very first step?",
+   "options": [
+    "Make Repairs",
+    "Report",
+    "Initial Inspection",
+    "Place Bid"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "In the Preservation Cycle, what comes right after \"Place Bid\"?",
+   "options": [
+    "Get Approval",
+    "Make Repairs",
+    "List Damages",
+    "Re-inspect"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "In the Preservation Cycle, what comes after \"Make Repairs\"?",
+   "options": [
+    "Initial Inspection",
+    "Place Bid",
+    "Re-inspect",
+    "List Damages"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "Which one is NOT a vendor type mentioned in the training?",
+   "options": [
+    "Plumbing vendors",
+    "Web design vendors",
+    "Roofing vendors",
+    "Debris/Transport vendors"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "We communicate with the Client through:",
+   "options": [
+    "PPW",
+    "Text messages only",
+    "The client's own app",
+    "Social media"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "We communicate with the Vendors through:",
+   "options": [
+    "Street mail",
+    "The bank's website",
+    "The client's app",
+    "PPW"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "A work order consists of how many parts?",
+   "options": [
+    "3",
+    "2",
+    "6",
+    "4"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "Which of these is one of the 4 parts of a work order?",
+   "options": [
+    "Vendor's personal profile",
+    "Neighborhood crime map",
+    "Weather forecast",
+    "Payment information"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "In the address \"7406 VICTORIA BROOK TRACE RICHMOND TX 77407\", what is \"TX\"?",
+   "options": [
+    "Zip code",
+    "City name",
+    "Street name",
+    "State"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "In the address \"7406 VICTORIA BROOK TRACE RICHMOND TX 77407\", what is \"77407\"?",
+   "options": [
+    "Zip code",
+    "Street name",
+    "House number",
+    "State"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "In the address \"7406 VICTORIA BROOK TRACE RICHMOND TX 77407\", what is \"7406\"?",
+   "options": [
+    "Loan number",
+    "House number",
+    "Work order number",
+    "Zip code"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "How do we verify that the vendor went to the correct property?",
+   "options": [
+    "Check the color of the house",
+    "Ask the vendor to say yes or no",
+    "Match the GPS coordinates in the photo's EXIF data with the property address in Google Maps",
+    "Count the number of photos"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "In the example, the photo's GPS point was only 19 feet from the property address. What does this mean?",
+   "options": [
+    "We went to the correct property",
+    "The photo is fake",
+    "The address must be changed",
+    "We went to the wrong property"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "Bank loan information on a work order helps to determine:",
+   "options": [
+    "LB Code and client budget",
+    "The vendor's salary",
+    "The number of photos required",
+    "The weather"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "What does the house type on the work order determine?",
+   "options": [
+    "The invoice number",
+    "The due date",
+    "The PCR form",
+    "The lockbox type"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "If neither a lockbox code nor a key code is provided, you should:",
+   "options": [
+    "Wait for the vendor to guess the code",
+    "Contact the client immediately",
+    "Cancel the work order",
+    "Break the door"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "The client asks to change the locks. What must you do first?",
+   "options": [
+    "Do nothing",
+    "Change them and inform later",
+    "Get pre-approval before any work is done",
+    "Ask the vendor to decide"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "Which describes a Pre-sale property?",
+   "options": [
+    "A property that is already sold",
+    "Under a loan (FHA/FNMA/WF/VA/CONV) with $5000.00 funding",
+    "An REO property with funding equal to property value",
+    "A property with no funding at all"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "What is the funding of a Post-sale (REO) property?",
+   "options": [
+    "$5000.00",
+    "The property value",
+    "No funding",
+    "$1250.00"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "A Post-sale property is more concerned about:",
+   "options": [
+    "Only securing",
+    "Marketing",
+    "Quick fixes",
+    "Following HUD instructions"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "Pre-sale properties follow whose instructions?",
+   "options": [
+    "HUD",
+    "Their own HOA",
+    "The vendor",
+    "The neighbors"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "For how long does the bank maintain the property after it is reported vacant?",
+   "options": [
+    "3 months",
+    "5 years",
+    "1 year",
+    "1 week"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "Which is a reason the bank waits during the initial period?",
+   "options": [
+    "Banks like to wait for no reason",
+    "The previous owner may retrieve personals or pay back the loan",
+    "To let the grass grow",
+    "To increase the vendor's fees"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "Which is the best form of written communication with the client?",
+   "options": [
+    "Verbal message",
+    "Job note",
+    "Email",
+    "Phone call"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "Additional approvals from the client will always come through:",
+   "options": [
+    "Job note",
+    "A friend",
+    "Social media",
+    "Email"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "For an emergency, how does the client place a request?",
+   "options": [
+    "Through the vendor",
+    "Through an immediate call",
+    "By posting a letter",
+    "By waiting for the next email"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "As a processor, your job between the client's interest and the vendor's interest is to:",
+   "options": [
+    "Find the middle ground",
+    "Always side with the vendor",
+    "Ignore both",
+    "Always side with the client"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "In the ICC checklist, what does HVAC stand for?",
+   "options": [
+    "Heat, Vapor & Air Cooling",
+    "Home Value Assessment Cost",
+    "High Voltage Alternating Current",
+    "Heating, Ventilation & Air Condition"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "Which of these are listed as Trip Hazards in the ICC checklist?",
+   "options": [
+    "Mold and mildew",
+    "Broken glass",
+    "Loose wires, loose carpet and loose floors",
+    "Fire damage"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "In the Day 1 assignment, how many correct images must you find for each item?",
+   "options": [
+    "At least 2",
+    "None",
+    "Exactly 10",
+    "Only 1"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "In the Day 1 assignment, each item's short description must be within:",
+   "options": [
+    "1 sentence",
+    "5000 words",
+    "50 words",
+    "500 words"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "Securing means:",
+   "options": [
+    "Preventing access",
+    "Cleaning the property",
+    "Selling the property",
+    "Painting the property"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "When does Pre-sale securing start?",
+   "options": [
+    "After the sale to a new owner",
+    "After the auction",
+    "Never",
+    "When the property is evicted"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "After eviction, who holds the liability of security until the bank takes over?",
+   "options": [
+    "The neighbor",
+    "The vendor",
+    "The Sheriff",
+    "The previous owner"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "In an Initial Secure on a Pre-sale property, how many secondary doors are re-keyed?",
+   "options": [
+    "None",
+    "All doors",
+    "Only 1",
+    "Exactly 3"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "Which keys and lockbox are used for Pre-sale securing?",
+   "options": [
+    "REO digital codes",
+    "Any random keys",
+    "HUD coded keys and lockbox",
+    "No keys"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "What does REO stand for?",
+   "options": [
+    "Repair and Estimate Order",
+    "Real Estate Offer",
+    "Real-Estate Owned",
+    "Regular Estate Office"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "When does Post-sale securing start?",
+   "options": [
+    "When the grass is cut",
+    "When the owner is evicted",
+    "After the property is sold at auction to an REO",
+    "Before the eviction"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "What does a Final Secure for an REO include?",
+   "options": [
+    "Nothing is changed",
+    "All doors are re-keyed and a new digital online lockbox is installed",
+    "Only a securing sticker is posted",
+    "Only one secondary door is re-keyed"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "In Post-sale, which sign might be posted?",
+   "options": [
+    "A \"For Sale\" sign",
+    "An eviction notice",
+    "A \"Keep Out\" sign only",
+    "A HUD securing sticker"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "In Post-sale securing, the pool:",
+   "options": [
+    "Must always be drained",
+    "Must always be filled with sand",
+    "May be left open",
+    "Must always be boarded"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "Which codes does an REO use?",
+   "options": [
+    "Only 4-digit loan codes",
+    "Only HUD codes",
+    "Any code available in the market, never HUD codes",
+    "Only the neighbor's code"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "A Re-secure order is started after:",
+   "options": [
+    "The debris is removed",
+    "A grass cut is completed",
+    "The lockbox is installed",
+    "Someone reports a forced entry or any security issue"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "What happens if you bid to secure all doors and unnecessary items on a Pre-sale property?",
+   "options": [
+    "The client will give you a bonus",
+    "The client may reduce the work order because it shows you do not know the rules",
+    "The client will pay extra",
+    "Nothing happens"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "Re-securing rules are based on:",
+   "options": [
+    "The vendor's choice",
+    "The client serving the property",
+    "Hard and fast universal rules",
+    "Weather conditions"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "How many types of lockboxes are described in the training?",
+   "options": [
+    "5",
+    "1",
+    "2",
+    "3"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "HUD uses which number as its Lockbox (LB) code?",
+   "options": [
+    "The first 4 digits of the zip code",
+    "The vendor's phone number",
+    "The house number",
+    "The last 4 digits of the loan number"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "When must the vendor provide photos of the lockbox and keys inside it?",
+   "options": [
+    "Never",
+    "Only on the last visit",
+    "Only on the first visit",
+    "On each visit to the property"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "A client asks for a \"lock change\". It usually means changing:",
+   "options": [
+    "The windows",
+    "Only the key",
+    "Only the doorbell",
+    "The full lockset (knoblock and deadbolt)"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "What should you do about an antique lockset?",
+   "options": [
+    "Paint it",
+    "Never change it; install a padlock and hasp above it",
+    "Remove it and throw it away",
+    "Replace it with a Kwikset lock"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "Where can the standard-grade securing items be purchased?",
+   "options": [
+    "MFS Supplies",
+    "Any street shop",
+    "The client's app",
+    "PPW"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "Which item is shown in the picture?",
+   "options": [
+    "Padlock",
+    "Knoblock",
+    "Hasp",
+    "Deadbolt"
+   ],
+   "correct": 1,
+   "image": "images/d2_knob.jpg"
+  },
+  {
+   "question": "Which item is shown in the picture?",
+   "options": [
+    "Padlock",
+    "Deadbolt",
+    "Chain",
+    "Knoblock"
+   ],
+   "correct": 1,
+   "image": "images/d2_deadbolt.jpg"
+  },
+  {
+   "question": "Which item is shown in the picture?",
+   "options": [
+    "Hasp",
+    "Knoblock",
+    "Padlock",
+    "Deadbolt"
+   ],
+   "correct": 2,
+   "image": "images/d2_padlock.jpg"
+  },
+  {
+   "question": "Which item is shown in the picture?",
+   "options": [
+    "Deadbolt",
+    "Hasp",
+    "Chain",
+    "Knoblock"
+   ],
+   "correct": 1,
+   "image": "images/d2_hasp.jpg"
+  },
+  {
+   "question": "A HUD loan number ends with 1. Which key code should be installed?",
+   "options": [
+    "44535",
+    "35241",
+    "66767",
+    "77435"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "Which type of out-building is shown in the picture?",
+   "options": [
+    "Shed",
+    "Mother-in-law suite",
+    "Barn",
+    "Detached garage"
+   ],
+   "correct": 3,
+   "image": "images/d2_garage.jpg"
+  },
+  {
+   "question": "Which type of out-building is shown in the picture?",
+   "options": [
+    "Shed",
+    "Silo",
+    "Detached garage",
+    "Barn"
+   ],
+   "correct": 0,
+   "image": "images/d2_shed.jpg"
+  },
+  {
+   "question": "Which type of out-building is shown in the picture?",
+   "options": [
+    "Barn",
+    "Shed",
+    "Silo",
+    "Detached garage"
+   ],
+   "correct": 0,
+   "image": "images/d2_barn.jpg"
+  },
+  {
+   "question": "Out-buildings are secured with:",
+   "options": [
+    "Padlock, hasp or chains",
+    "Glass covers",
+    "Plywood only",
+    "A securing sticker only"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "How many padlocks are installed to secure an attached garage overhead door?",
+   "options": [
+    "1 on the handle",
+    "4 on the roof",
+    "None",
+    "2, one on each track"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "Which is the BEST way to secure a pool?",
+   "options": [
+    "Cover it with a lightweight cover, spring and bolts",
+    "Leave it open",
+    "Fill it with soil",
+    "Board it always"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "The pool in the picture has a fence around it. What is the conditional method?",
+   "options": [
+    "Bid to board it",
+    "Bid to drain it",
+    "Bid to lock it",
+    "Do nothing"
+   ],
+   "correct": 2,
+   "image": "images/d2_fencedpool.jpg"
+  },
+  {
+   "question": "When do we board a pool?",
+   "options": [
+    "Only if requested",
+    "Always",
+    "Never",
+    "Only in summer"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "What kind of crawlspace securing is shown in the picture?",
+   "options": [
+    "Glass door",
+    "Chain-link gate",
+    "Brick wall",
+    "Plywood security door"
+   ],
+   "correct": 3,
+   "image": "images/d2_crawl_ply.jpg"
+  },
+  {
+   "question": "What is the height of a basement?",
+   "options": [
+    "15 ft",
+    "3 ft",
+    "8 ft",
+    "30 inches"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "The metal door shown in the picture is used for exterior access to the basement. What is it called?",
+   "options": [
+    "Crawlspace door",
+    "Bilco door",
+    "Garage door",
+    "Pet door"
+   ],
+   "correct": 1,
+   "image": "images/d2_bilco.jpg"
+  },
+  {
+   "question": "Basement well windows (shown in the picture) are secured with:",
+   "options": [
+    "Paint",
+    "Clear covers",
+    "Padlock and chain",
+    "Plywood boards"
+   ],
+   "correct": 1,
+   "image": "images/d2_wellwindow.jpg"
+  },
+  {
+   "question": "Perimeter securing means securing the:",
+   "options": [
+    "Fence",
+    "Roof",
+    "Garage opener",
+    "Basement stairs"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "How are doors boarded?",
+   "options": [
+    "A security door is made using the board and secured with a padlock",
+    "They are painted over",
+    "The board is nailed directly on the door",
+    "They are never boarded"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "The picture shows a broken window secured on the spot at low cost. What is this action called?",
+   "options": [
+    "Boarding",
+    "Re-glazing",
+    "Winterizing",
+    "Painting"
+   ],
+   "correct": 0,
+   "image": "images/d2_boarded_window.jpg"
+  },
+  {
+   "question": "Debris is best described as something that:",
+   "options": [
+    "Has no value, is unwanted and reduces the property value",
+    "Is only found outside",
+    "Increases the property value",
+    "Is always personal and valuable"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "Which kinds of debris are considered ICC issues?",
+   "options": [
+    "Perishable, Hazardous and Bodily fluid",
+    "General and Heavy",
+    "Natural and General",
+    "Heavy and Generated"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "Debris is measured in which unit?",
+   "options": [
+    "Cubic yards (cyds)",
+    "Pounds",
+    "Linear feet",
+    "Square feet"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "Leaves, limbs, sticks, vines and clippings are which type of debris?",
+   "options": [
+    "Hazardous",
+    "Perishable",
+    "General",
+    "Natural"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "Food left in the refrigerator is which type of debris?",
+   "options": [
+    "Perishable",
+    "General",
+    "Heavy",
+    "Natural"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "Gas tanks, broken glass and paint buckets are which type of debris?",
+   "options": [
+    "Perishable",
+    "General",
+    "Hazardous",
+    "Natural"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "In the rainy season, wet leaves should:",
+   "options": [
+    "Not be bid, because they cannot be raked and approval is nearly impossible",
+    "Be sold",
+    "Be burned on site",
+    "Always be bid first"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "What is the pre-approval/allowable for removing perishable debris for Pre-sale clients?",
+   "options": [
+    "$210.00",
+    "$50.00",
+    "$350.00",
+    "$1250.00"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "At $50 per cyd, how many cyds does the $1250 perishable allowable cover?",
+   "options": [
+    "125 cyds",
+    "25 cyds",
+    "50 cyds",
+    "12 cyds"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "In an Initial Secure order, if there is a fridge in the kitchen, what must you force your vendor to do?",
+   "options": [
+    "Ignore it",
+    "Unplug and sell it",
+    "Paint it",
+    "Open it and take photos of it"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "Post-sale clients usually prefer which option for debris?",
+   "options": [
+    "Sales clean only",
+    "Storing it",
+    "Trash-out",
+    "Leaving it"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "When will a Pre-sale client remove General debris?",
+   "options": [
+    "Always",
+    "Every month",
+    "Never under any case",
+    "Only if there is a potential buyer interested"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "What is the removal cost range of Heavy debris per cyd?",
+   "options": [
+    "$90-$120",
+    "$300-$400",
+    "$30-$50",
+    "$10-$20"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "When bidding to trim, remove or repair something, what should you do about generated debris?",
+   "options": [
+    "Ignore it",
+    "Bid it as a separate line item",
+    "Add the generated debris cost to that bid and never bid it separately",
+    "Ask the vendor to pay for it"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "For a bodily fluid problem, what do you remove and what do you bid additionally?",
+   "options": [
+    "Remove the roof and bid for tarp",
+    "Nothing is required",
+    "Remove the carpet and bid for respirators",
+    "Remove the door and bid for paint"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "Anything that has an emotional value is called:",
+   "options": [
+    "Perishable debris",
+    "General debris",
+    "Hazardous debris",
+    "A personal"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "What should be done with personals during Pre-sale?",
+   "options": [
+    "Throw them away immediately",
+    "Sell them",
+    "Give them to the vendor",
+    "Do not remove or store them, unless the client asks"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "In Pre-sale, personals are outside and exposed to weather. What do you bid?",
+   "options": [
+    "Relocate inside, or stack in the backyard and cover with a tarp",
+    "Burn them",
+    "Throw them to the dumpster",
+    "Leave them in the rain"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "In Post-sale, what do you bid for personals?",
+   "options": [
+    "Nothing",
+    "A lawsuit",
+    "Storage for 30 days",
+    "A Trash-out"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "When measuring debris during bidding vs removing, what is correct?",
+   "options": [
+    "Only count photos",
+    "Never measure",
+    "Estimate when removing and measure when bidding",
+    "Estimate by eye when bidding, and take load count and measurement when removing"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "Which is true for Pre-sale debris removal?",
+   "options": [
+    "Only perishable and hazardous debris are removed, with a budget of $1250",
+    "Everything is removed with no budget",
+    "Dumpsters are always approved",
+    "Personals are always thrown out"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "Which client approves a Dumpster?",
+   "options": [
+    "Pre-sale",
+    "Post-sale",
+    "Neither",
+    "Both always"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "What is the removal rate for the small dead animal shown (a bird)?",
+   "options": [
+    "$210.00",
+    "$50.00",
+    "$25.00",
+    "$125.00"
+   ],
+   "correct": 2,
+   "image": "images/d3_bird.jpg"
+  },
+  {
+   "question": "What is the removal rate for the medium dead animal shown (a raccoon)?",
+   "options": [
+    "$125.00",
+    "$50.00",
+    "$25.00",
+    "$210.00"
+   ],
+   "correct": 1,
+   "image": "images/d3_raccoon.jpg"
+  },
+  {
+   "question": "What is the removal rate for the large dead animal shown (a deer)?",
+   "options": [
+    "$125.00",
+    "$50.00",
+    "$70.00",
+    "$25.00"
+   ],
+   "correct": 0,
+   "image": "images/d3_deer.jpg"
+  },
+  {
+   "question": "Which is part of the dead animal handling steps?",
+   "options": [
+    "Leave it for a week",
+    "Move it to the neighbor's yard",
+    "Paint over it",
+    "Bag it, seal it tight, check for rabies, burn or bury"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "What is the Allowable for an abandoned vehicle?",
+   "options": [
+    "$50",
+    "$350",
+    "$1250",
+    "$210"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "The car in the picture has no wheel. Can it be moved with the $210 allowable?",
+   "options": [
+    "Yes, if painted",
+    "Only on Sundays",
+    "No, bid for towing",
+    "Yes, always"
+   ],
+   "correct": 2,
+   "image": "images/d3_nowheel.jpg"
+  },
+  {
+   "question": "A functional car with air in its wheels is handled by:",
+   "options": [
+    "Painting it",
+    "Burying it",
+    "Selling it to the vendor",
+    "Hooking it up and moving it to impound"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "What is a TITLE paper?",
+   "options": [
+    "A towing invoice",
+    "A driving license",
+    "A parking ticket",
+    "Vehicle purchase document / ownership paper"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "DMV will not issue the Title Paper unless:",
+   "options": [
+    "The grass is cut",
+    "The vehicle is repainted",
+    "The Sheriff's Office confirms the vehicle is abandoned",
+    "The vendor asks nicely"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "What does the Title Paper process cost?",
+   "options": [
+    "$70-$100",
+    "$1-$5",
+    "$500-$600",
+    "$1000-$1500"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "The number in the picture identifies the vehicle. How many digits does a VIN have?",
+   "options": [
+    "7",
+    "10",
+    "17",
+    "25"
+   ],
+   "correct": 2,
+   "image": "images/d3_vin.jpg"
+  },
+  {
+   "question": "Where can the VIN be found?",
+   "options": [
+    "Inside the trunk lid only",
+    "Only on the radio",
+    "Only on the tires",
+    "On the chassis, windshield or registration paper"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "During Pre-sale, debris on the front lawn is a:",
+   "options": [
+    "Heavy debris",
+    "Code violation",
+    "Normal condition",
+    "Personal belonging"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "What should you do in Pre-sale about debris on the front lawn?",
+   "options": [
+    "Leave it",
+    "Ask the neighbor to keep it",
+    "Burn it",
+    "Bid to relocate it to the shed or interior"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "The picture shows a dump receipt. How often does the client request one?",
+   "options": [
+    "Once a year",
+    "Only for hazardous debris",
+    "Never",
+    "Every time debris is removed"
+   ],
+   "correct": 3,
+   "image": "images/d3_receipt.jpg"
+  },
+  {
+   "question": "If a vendor does not provide a dump receipt, you can:",
+   "options": [
+    "Create a digital one and submit the PDF",
+    "Cancel the work order",
+    "Skip it",
+    "Ask the client to make it"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "How should images be sorted for debris orders?",
+   "options": [
+    "Randomly",
+    "By date, in ascending order",
+    "By vendor's name",
+    "By file size"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "Why should you always separate and match loads?",
+   "options": [
+    "To save time",
+    "Vendors may show the same debris in different organization and claim multiple loads",
+    "Because clients like more photos",
+    "To make the PDF longer"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "Which of these is a Don't?",
+   "options": [
+    "Bid for trash-out in a Pre-sale property",
+    "Sort images by date",
+    "Separate loads",
+    "Bid for PPE in hazardous conditions"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "If you bid for a dumpster, what should you bid instead of removing debris?",
+   "options": [
+    "Burying it",
+    "Nothing",
+    "Relocating it from the property to the dumpster",
+    "Removing it twice"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "Which is NOT one of the 3 common fence materials?",
+   "options": [
+    "Vinyl (PVC)",
+    "Chain-link",
+    "Glass",
+    "Wood"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "Which fence type is shown in the picture?",
+   "options": [
+    "Wood",
+    "Vinyl (PVC)",
+    "Chain-link",
+    "Iron"
+   ],
+   "correct": 2,
+   "image": "images/d4_chain.jpg"
+  },
+  {
+   "question": "Which fence type is shown in the picture?",
+   "options": [
+    "Vinyl (PVC)",
+    "Brick",
+    "Wood",
+    "Chain-link"
+   ],
+   "correct": 2,
+   "image": "images/d4_wood.jpg"
+  },
+  {
+   "question": "Which fence type is shown in the picture?",
+   "options": [
+    "Steel",
+    "Chain-link",
+    "Wood",
+    "Vinyl (PVC)"
+   ],
+   "correct": 3,
+   "image": "images/d4_vinyl.jpg"
+  },
+  {
+   "question": "What are the \"3 P's\" for a wooden fence?",
+   "options": [
+    "Paint, Plank, Price",
+    "Panel, Plan, Photo",
+    "Post, Panel, Permit",
+    "Post, Paint, Pay"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "How much is the permit for a wooden fence?",
+   "options": [
+    "$350",
+    "$500",
+    "$1250",
+    "$150"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "The WVW sandwich for pool boarding stands for:",
+   "options": [
+    "Wire, Vinyl, Wall",
+    "Wire mesh, Visqueen plastic, Wood frame",
+    "Wood, Varnish, Wire",
+    "Water, Vinyl, Wood"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "What is the pool in the picture secured with?",
+   "options": [
+    "A metal cover with springs",
+    "A WVW boarding (frame, plastic and wire mesh)",
+    "A tarp",
+    "Sand bags"
+   ],
+   "correct": 1,
+   "image": "images/d4_boarding.jpg"
+  },
+  {
+   "question": "How much space is needed around the perimeter of a pool to install a cover?",
+   "options": [
+    "At least 20 ft",
+    "At least 10 inches",
+    "At least 2 ft",
+    "None"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "If we cannot cover a pool for the standard rate, what should be added in the bid verbiage?",
+   "options": [
+    "**unable to complete for the allowable**",
+    "**price is final**",
+    "**vendor will decide later**",
+    "**no disclaimer needed**"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "What word should we NOT use for a pool cover?",
+   "options": [
+    "Tarp",
+    "Cover",
+    "Mesh",
+    "Spring"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "The pool cover in the picture is a:",
+   "options": [
+    "Wooden deck",
+    "Heavy-duty mesh cover",
+    "Plastic sheet",
+    "Fence"
+   ],
+   "correct": 1,
+   "image": "images/d4_mesh.jpg"
+  },
+  {
+   "question": "Which is a reason we cannot cover a pool?",
+   "options": [
+    "The pool has water",
+    "The pool is in a backyard",
+    "Not enough room around the perimeter",
+    "The pool is blue"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "The structure shown attached to a pool, such as a spa, is a reason we:",
+   "options": [
+    "Cannot cover the pool",
+    "Can cover the pool",
+    "Must demolish the house",
+    "Must paint it"
+   ],
+   "correct": 0,
+   "image": "images/d4_spa.jpg"
+  },
+  {
+   "question": "Which of these can block a pool cover installation?",
+   "options": [
+    "Grass",
+    "Handrail, slides and ladders",
+    "Mailbox",
+    "Fence paint"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "Pumping/Draining a pool includes:",
+   "options": [
+    "Boarding",
+    "Shocking",
+    "Painting",
+    "Fencing"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "What is the picture showing when a pool comes out of the ground?",
+   "options": [
+    "Pool shocking",
+    "Pool painting",
+    "Pool popping",
+    "Pool boarding"
+   ],
+   "correct": 2,
+   "image": "images/d4_popped.jpg"
+  },
+  {
+   "question": "What is the pool in the picture called?",
+   "options": [
+    "An empty in-ground pool",
+    "Pond",
+    "Hot tub",
+    "Above ground pool"
+   ],
+   "correct": 0,
+   "image": "images/d4_empty.jpg"
+  },
+  {
+   "question": "Screened rooms around pools are usually which sizes?",
+   "options": [
+    "1x1 top and 2x2 bottom",
+    "3x3 top only",
+    "10x10 all over",
+    "6x6 top and 2x6 bottom"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "If a pool is inside a screened room and not secured, what must we bid?",
+   "options": [
+    "Nothing",
+    "Only the screen",
+    "Secure the pool also and padlock the doors",
+    "Only the doors"
+   ],
+   "correct": 2,
+   "image": "images/d4_screen.jpg"
+  },
+  {
+   "question": "Upper panels of screened rooms require:",
+   "options": [
+    "A boat",
+    "Additional equipment like scaffolding",
+    "A helicopter",
+    "No tools"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "What is the equipment shown in the picture?",
+   "options": [
+    "Air conditioner",
+    "Water heater",
+    "Pool filter/pump",
+    "Generator"
+   ],
+   "correct": 2,
+   "image": "images/d4_pump.jpg"
+  },
+  {
+   "question": "An above ground pool in good condition may be dismantled and stored if:",
+   "options": [
+    "The pool is blue",
+    "The neighbor allows",
+    "A shed, porch or garage is present AND there is room",
+    "It is winter"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "An above ground pool in poor condition should be:",
+   "options": [
+    "Dismantled and removed, adding debris per cyd",
+    "Painted",
+    "Filled with soil",
+    "Left as is"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "Above ground pool covers should be made of:",
+   "options": [
+    "Polyethylene",
+    "Glass",
+    "Cotton",
+    "Wood"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "After moving or removing an above ground pool, we should bid to:",
+   "options": [
+    "Plant a tree",
+    "Fill in the depression to prevent a trip hazard",
+    "Paint the lawn",
+    "Fence the property"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "If there is water in an above ground pool that must be moved, we should bid to:",
+   "options": [
+    "Pump the pool",
+    "Add chemicals",
+    "Freeze it",
+    "Leave it"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "An above ground pool entirely surrounded by a deck is treated like:",
+   "options": [
+    "A house",
+    "An in-ground pool",
+    "A shed",
+    "A fence"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "An above ground pool has a partial deck in poor condition. What do we bid?",
+   "options": [
+    "Install a hot tub",
+    "Nothing",
+    "Paint the deck",
+    "Demolish the deck"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "An above ground pool has a partial deck in good condition. What do we bid?",
+   "options": [
+    "Paint it",
+    "Install a guard rail",
+    "Cover it with sand",
+    "Demolish it"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "What is the first step when a structure needs demolition?",
+   "options": [
+    "Ask the vendor to guess",
+    "Paint it",
+    "Find the size (sf)",
+    "Sell it"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "Which tools are used to find the size for a demolition?",
+   "options": [
+    "Instagram and Facebook",
+    "Compass",
+    "Dictionary",
+    "Melissa Data and Google Maps"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "For demolition of structures other than a house, which is used in the CE?",
+   "options": [
+    "Outbuilding",
+    "Fence",
+    "Pool",
+    "Complete Structure"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "The permit for demolition of an outbuilding is:",
+   "options": [
+    "$150",
+    "$500",
+    "$350",
+    "$1000"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "For a house demolition, which CE item is used?",
+   "options": [
+    "Fence",
+    "Complete Structure",
+    "Deck",
+    "Outbuilding"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "In addition to a permit, a house demolition needs:",
+   "options": [
+    "Planting grass only",
+    "Nothing",
+    "Shutting off utilities that apply and grading dirt",
+    "Painting the lot"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "What is the usual material of decking?",
+   "options": [
+    "Steel",
+    "Concrete",
+    "2x6s, not sheathing",
+    "Glass"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "For repairable deck damage, what should be noted in your bid description?",
+   "options": [
+    "The price is final",
+    "The vendor pays extra",
+    "No more bids will be made",
+    "If additional damage is found, additional bids will be provided"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "Each set of steps contains how many stringers?",
+   "options": [
+    "Two",
+    "One",
+    "Five",
+    "Three"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "Which part of the staircase is indicated as the stringer in the picture?",
+   "options": [
+    "The sloped board that supports the treads and risers",
+    "The vertical board between steps",
+    "The flat step you stand on",
+    "The handrail"
+   ],
+   "correct": 0,
+   "image": "images/d5_stringer.jpg"
+  },
+  {
+   "question": "The vertical part between two steps is called a:",
+   "options": [
+    "Tread",
+    "Riser",
+    "Newel",
+    "Stringer"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "How many lf of stringer is needed per step?",
+   "options": [
+    "0.1 lf",
+    "1 lf",
+    "10 lf",
+    "4 lf"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "How wide are standard steps?",
+   "options": [
+    "10 feet",
+    "1 foot",
+    "4 feet",
+    "8 inches"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "What is missing from the staircase in the picture?",
+   "options": [
+    "Treads",
+    "Risers",
+    "Floor",
+    "Stringers"
+   ],
+   "correct": 1,
+   "image": "images/d5_openriser.jpg"
+  },
+  {
+   "question": "Concrete steps can be installed in which 2 ways?",
+   "options": [
+    "Painted or tiled",
+    "Glued or taped",
+    "Poured or precast",
+    "Bolted or nailed"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "The steps in the picture are:",
+   "options": [
+    "Steel steps",
+    "Fiberglass steps",
+    "Precast concrete steps",
+    "Wooden steps"
+   ],
+   "correct": 2,
+   "image": "images/d5_precast.jpg"
+  },
+  {
+   "question": "Which is NOT a contractor's cost to be aware of when bidding?",
+   "options": [
+    "Insurance",
+    "Labor",
+    "Materials",
+    "The client's hobbies"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "What is our goal for a minimum margin per work order?",
+   "options": [
+    "1%",
+    "90%",
+    "50%",
+    "10%"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "The contractor's payout is calculated as the client's approval after discount multiplied by:",
+   "options": [
+    "0.25",
+    "0.1",
+    "1.0",
+    "0.6"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "A $100 approval with a 25% discount gives the contractor a payout of:",
+   "options": [
+    "$45",
+    "$30",
+    "$60",
+    "$75"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "A $200 approval with a 25% discount. What is the contractor payout?",
+   "options": [
+    "$90",
+    "$120",
+    "$100",
+    "$150"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "Replacing a staircase may require an architect with a flat fee of:",
+   "options": [
+    "$200",
+    "$500",
+    "$350",
+    "$2,000"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "Which is NOT a type of prefabricated step material?",
+   "options": [
+    "Wood",
+    "Glass",
+    "Steel",
+    "Cement"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "When bidding to replace up to how many steps do we bid prefabricated steps?",
+   "options": [
+    "5",
+    "10",
+    "20",
+    "2"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "A raised area of what height requires a guardrail?",
+   "options": [
+    "60\"",
+    "30\" or higher",
+    "6\"",
+    "12\""
+   ],
+   "correct": 1
+  },
+  {
+   "question": "How many steps to a deck indicate that a guardrail is needed?",
+   "options": [
+    "1 step",
+    "3 steps or more",
+    "2 steps",
+    "Only 10 steps"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "How much guardrail length is bid using the \"sub/bottom rail\"?",
+   "options": [
+    "3x the length of the deck",
+    "1x",
+    "Half the length",
+    "10x"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "What size are exterior doors usually?",
+   "options": [
+    "12\" x 20\"",
+    "36\" x 80\"",
+    "60\" x 100\"",
+    "20\" x 40\""
+   ],
+   "correct": 1
+  },
+  {
+   "question": "When replacing an exterior door jamb, include a permit for:",
+   "options": [
+    "$500",
+    "$350",
+    "$1000",
+    "$50"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "Should you bid to change the jamb if it is not damaged?",
+   "options": [
+    "Only on interior doors",
+    "Yes, always",
+    "Only in winter",
+    "No"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "What is a pre-hung door?",
+   "options": [
+    "A door with no frame",
+    "A door painted in advance",
+    "A door that comes already attached to a jamb",
+    "A door with no hinges"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "Which material is correct for boarding to HUD specs?",
+   "options": [
+    "Foam",
+    "OSB",
+    "Cardboard",
+    "CDX plywood"
+   ],
+   "correct": 3,
+   "image": "images/d5_cdx.jpg"
+  },
+  {
+   "question": "The board in the picture must NOT be used for HUD boarding. What is it?",
+   "options": [
+    "CDX plywood",
+    "OSB",
+    "Drywall",
+    "Glass"
+   ],
+   "correct": 1,
+   "image": "images/d5_osb.jpg"
+  },
+  {
+   "question": "How many braces are used per opening in HUD boarding?",
+   "options": [
+    "1",
+    "2",
+    "10",
+    "5"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "Which fastener is NOT allowed in HUD boarding?",
+   "options": [
+    "Screws",
+    "Washers",
+    "Nuts",
+    "Carriage bolts"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "What thickness of plywood is used for windows?",
+   "options": [
+    "1/2\"",
+    "2\"",
+    "5/8\"",
+    "3/4\""
+   ],
+   "correct": 0
+  },
+  {
+   "question": "What thickness is used for large, sliding, French and garage doors?",
+   "options": [
+    "5/8\"",
+    "3/4\"",
+    "1/4\"",
+    "1/2\""
+   ],
+   "correct": 1
+  },
+  {
+   "question": "What is the length of carriage bolts used for boarding?",
+   "options": [
+    "12\"",
+    "2\"",
+    "1\"",
+    "30\""
+   ],
+   "correct": 0
+  },
+  {
+   "question": "Why do we bid to replace a sliding glass door instead of re-glazing?",
+   "options": [
+    "It is more expensive to replace",
+    "It is cheaper to replace and needs tempered glass",
+    "Re-glazing is illegal everywhere",
+    "Glass is never used"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "Boarding that uses clear panels like the window in the picture is called:",
+   "options": [
+    "Clear or polycarbonate boarding",
+    "Plywood boarding",
+    "Steel boarding",
+    "Tarp boarding"
+   ],
+   "correct": 0,
+   "image": "images/d5_clear.jpg"
+  },
+  {
+   "question": "Which place requires clear boarding?",
+   "options": [
+    "Alaska",
+    "Texas",
+    "Ohio",
+    "Florida"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "Which is a brand of clear boarding?",
+   "options": [
+    "TrashOut",
+    "SecureView",
+    "PPW",
+    "Bilco"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "What is the width of a garage door made for a single car?",
+   "options": [
+    "4'",
+    "16'",
+    "20'",
+    "8'"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "What is the standard garage door height?",
+   "options": [
+    "7' or 8'",
+    "20'",
+    "3'",
+    "12'"
+   ],
+   "correct": 0
+  },
+  {
+   "question": "If a garage door is dented but secured, it is:",
+   "options": [
+    "A conveyance issue",
+    "Ignored completely",
+    "Not a conveyance issue but should be damage reported",
+    "Demolished"
+   ],
+   "correct": 2
+  },
+  {
+   "question": "How do we secure an overhead garage door?",
+   "options": [
+    "Paint it",
+    "Nail it shut",
+    "Use glue",
+    "Padlock the inner track"
+   ],
+   "correct": 3
+  },
+  {
+   "question": "Garage doors cannot be bolt boarded. We need to:",
+   "options": [
+    "Use screws only",
+    "Remove the door",
+    "Build a frame with 2x4s",
+    "Use plywood on the outside"
+   ],
+   "correct": 2,
+   "image": "images/d5_garage_frame.jpg"
+  },
+  {
+   "question": "The garage in the picture has a separate small door beside the overhead door. This door is called a:",
+   "options": [
+    "Bilco door",
+    "French door",
+    "Sliding door",
+    "Man door"
+   ],
+   "correct": 3,
+   "image": "images/d5_mandoor.jpg"
+  },
+  {
+   "question": "What is the allowable price for installing a security door?",
+   "options": [
+    "$1250",
+    "$150",
+    "$500",
+    "$15"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "If a window is boarded, what bid must be provided?",
+   "options": [
+    "Nothing",
+    "De-board and re-glaze",
+    "Paint the board",
+    "Keep it forever"
+   ],
+   "correct": 1
+  },
+  {
+   "question": "Does the boarding in the picture meet HUD specs?",
+   "options": [
+    "Only on Fridays",
+    "Yes, if painted",
+    "No, it uses OSB",
+    "Yes, it is perfect"
+   ],
+   "correct": 2,
+   "image": "images/d5_osb_board.jpg"
+  },
+  {
+   "question": "When using Repairbase, you should:",
+   "options": [
+    "Put everything in one line",
+    "Separate your bids into separate areas",
+    "Skip photos",
+    "Only bid doors"
+   ],
+   "correct": 1
+  }
+ ]
+}
